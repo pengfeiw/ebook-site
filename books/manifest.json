@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-17T09:46:18.477Z",
+  "defaultPassphraseHint": "请支持正版",
+  "books": [
+    {
+      "id": "47c006edc67cf5abdbab",
+      "title": "遮天",
+      "author": "",
+      "format": "epub",
+      "fileNameHash": "071de2b371835117",
+      "assetPath": "/books/assets/47c006edc67cf5abdbab.ebook",
+      "byteSize": 12697823,
+      "contentHashPrefix": "fb243e9c625d9fe9",
+      "encrypted": true,
+      "crypto": {
+        "algorithm": "AES-GCM",
+        "kdf": "PBKDF2",
+        "hash": "SHA-256",
+        "iterations": 310000,
+        "iv": "ErHdUj0KPSIrrXa+",
+        "salt": "meQey1VVhnroQy03aW7iDg==",
+        "keyVersion": 1
+      }
+    }
+  ]
+}
