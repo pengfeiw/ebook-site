@@ -1,11 +1,1846 @@
 {
   "version": 2,
-  "generatedAt": "2026-07-18T10:24:35.839Z",
+  "generatedAt": "2026-07-18T12:27:43.926Z",
   "access": {
     "algorithm": "SHA-256",
     "passphraseHash": "528e425e1d79b556b130ba9193c2419fb2e452260885de3923664c47abf621e2"
   },
   "books": [
+    {
+      "id": "10fd5733238a995330e3",
+      "title": "C++ Primer, Fifth Edition",
+      "author": "",
+      "format": "pdf",
+      "sourceHref": "/books/content/10fd5733238a995330e3/source.pdf",
+      "fileNameHash": "4c5d128dca9ea60d",
+      "byteSize": 52450433,
+      "contentHashPrefix": "2524f62521b19773",
+      "protected": true,
+      "chapters": [
+        {
+          "id": "outline-0",
+          "title": "C++ Primer, Fifth Edition",
+          "href": "",
+          "index": 0,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1
+          }
+        },
+        {
+          "id": "outline-0-0",
+          "title": "　Contents",
+          "href": "",
+          "index": 1,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 4
+          }
+        },
+        {
+          "id": "outline-0-1",
+          "title": "　Preface",
+          "href": "",
+          "index": 2,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 21
+          }
+        },
+        {
+          "id": "outline-0-2",
+          "title": "　Chapter 1. Getting Started",
+          "href": "",
+          "index": 3,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 25
+          }
+        },
+        {
+          "id": "outline-0-2-0",
+          "title": "　　1.1. Writing a Simple C++ Program",
+          "href": "",
+          "index": 4,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 27
+          }
+        },
+        {
+          "id": "outline-0-2-1",
+          "title": "　　1.2. A First Look at Input/Output",
+          "href": "",
+          "index": 5,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 30
+          }
+        },
+        {
+          "id": "outline-0-2-2",
+          "title": "　　1.3. A Word about Comments",
+          "href": "",
+          "index": 6,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 35
+          }
+        },
+        {
+          "id": "outline-0-2-3",
+          "title": "　　1.4. Flow of Control",
+          "href": "",
+          "index": 7,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 37
+          }
+        },
+        {
+          "id": "outline-0-2-4",
+          "title": "　　1.5. Introducing Classes",
+          "href": "",
+          "index": 8,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 46
+          }
+        },
+        {
+          "id": "outline-0-2-5",
+          "title": "　　1.6. The Bookstore Program",
+          "href": "",
+          "index": 9,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 52
+          }
+        },
+        {
+          "id": "outline-0-2-6",
+          "title": "　　Chapter Summary",
+          "href": "",
+          "index": 10,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 53
+          }
+        },
+        {
+          "id": "outline-0-2-7",
+          "title": "　　Defined Terms",
+          "href": "",
+          "index": 11,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 53
+          }
+        },
+        {
+          "id": "outline-0-3",
+          "title": "　Part I:The Basics",
+          "href": "",
+          "index": 12,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 58
+          }
+        },
+        {
+          "id": "outline-0-3-0",
+          "title": "　　Chapter 2. Variables and Basic Types",
+          "href": "",
+          "index": 13,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 59
+          }
+        },
+        {
+          "id": "outline-0-3-0-0",
+          "title": "　　　2.1. Primitive Built-in Types",
+          "href": "",
+          "index": 14,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 60
+          }
+        },
+        {
+          "id": "outline-0-3-0-1",
+          "title": "　　　2.2. Variables",
+          "href": "",
+          "index": 15,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 72
+          }
+        },
+        {
+          "id": "outline-0-3-0-2",
+          "title": "　　　2.3. Compound Types",
+          "href": "",
+          "index": 16,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 82
+          }
+        },
+        {
+          "id": "outline-0-3-0-3",
+          "title": "　　　2.4. const Qualifier",
+          "href": "",
+          "index": 17,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 94
+          }
+        },
+        {
+          "id": "outline-0-3-0-4",
+          "title": "　　　2.5. Dealing with Types",
+          "href": "",
+          "index": 18,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 105
+          }
+        },
+        {
+          "id": "outline-0-3-0-5",
+          "title": "　　　2.6. Defining Our Own Data Structures",
+          "href": "",
+          "index": 19,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 111
+          }
+        },
+        {
+          "id": "outline-0-3-0-6",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 20,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 118
+          }
+        },
+        {
+          "id": "outline-0-3-0-7",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 21,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 118
+          }
+        },
+        {
+          "id": "outline-0-3-1",
+          "title": "　　Chapter 3. Strings, Vectors, and Arrays",
+          "href": "",
+          "index": 22,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 123
+          }
+        },
+        {
+          "id": "outline-0-3-1-0",
+          "title": "　　　3.1. Namespace using Declarations",
+          "href": "",
+          "index": 23,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 123
+          }
+        },
+        {
+          "id": "outline-0-3-1-1",
+          "title": "　　　3.2. Library string Type",
+          "href": "",
+          "index": 24,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 125
+          }
+        },
+        {
+          "id": "outline-0-3-1-2",
+          "title": "　　　3.3. Library vector Type",
+          "href": "",
+          "index": 25,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 141
+          }
+        },
+        {
+          "id": "outline-0-3-1-3",
+          "title": "　　　3.4. Introducing Iterators",
+          "href": "",
+          "index": 26,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 153
+          }
+        },
+        {
+          "id": "outline-0-3-1-4",
+          "title": "　　　3.5. Arrays",
+          "href": "",
+          "index": 27,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 162
+          }
+        },
+        {
+          "id": "outline-0-3-1-5",
+          "title": "　　　3.6. Multidimensional Arrays",
+          "href": "",
+          "index": 28,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 178
+          }
+        },
+        {
+          "id": "outline-0-3-1-6",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 29,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 185
+          }
+        },
+        {
+          "id": "outline-0-3-1-7",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 30,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 185
+          }
+        },
+        {
+          "id": "outline-0-3-2",
+          "title": "　　Chapter 4. Expressions",
+          "href": "",
+          "index": 31,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 187
+          }
+        },
+        {
+          "id": "outline-0-3-2-0",
+          "title": "　　　4.1. Fundamentals",
+          "href": "",
+          "index": 32,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 188
+          }
+        },
+        {
+          "id": "outline-0-3-2-1",
+          "title": "　　　4.2. Arithmetic Operators",
+          "href": "",
+          "index": 33,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 194
+          }
+        },
+        {
+          "id": "outline-0-3-2-2",
+          "title": "　　　4.3. Logical and Relational Operators",
+          "href": "",
+          "index": 34,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 197
+          }
+        },
+        {
+          "id": "outline-0-3-2-3",
+          "title": "　　　4.4. Assignment Operators",
+          "href": "",
+          "index": 35,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 201
+          }
+        },
+        {
+          "id": "outline-0-3-2-4",
+          "title": "　　　4.5. Increment and Decrement Operators",
+          "href": "",
+          "index": 36,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 205
+          }
+        },
+        {
+          "id": "outline-0-3-2-5",
+          "title": "　　　4.6. The Member Access Operators",
+          "href": "",
+          "index": 37,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 208
+          }
+        },
+        {
+          "id": "outline-0-3-2-6",
+          "title": "　　　4.7. The Conditional Operator",
+          "href": "",
+          "index": 38,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 209
+          }
+        },
+        {
+          "id": "outline-0-3-2-7",
+          "title": "　　　4.8. The Bitwise Operators",
+          "href": "",
+          "index": 39,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 211
+          }
+        },
+        {
+          "id": "outline-0-3-2-8",
+          "title": "　　　4.9. The sizeof Operator",
+          "href": "",
+          "index": 40,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 216
+          }
+        },
+        {
+          "id": "outline-0-3-2-9",
+          "title": "　　　4.10. Comma Operator",
+          "href": "",
+          "index": 41,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 217
+          }
+        },
+        {
+          "id": "outline-0-3-2-10",
+          "title": "　　　4.11. Type Conversions",
+          "href": "",
+          "index": 42,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 219
+          }
+        },
+        {
+          "id": "outline-0-3-2-11",
+          "title": "　　　4.12. Operator Precedence Table",
+          "href": "",
+          "index": 43,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 228
+          }
+        },
+        {
+          "id": "outline-0-3-2-12",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 44,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 229
+          }
+        },
+        {
+          "id": "outline-0-3-2-13",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 45,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 230
+          }
+        },
+        {
+          "id": "outline-0-3-3",
+          "title": "　　Chapter 5. Statements",
+          "href": "",
+          "index": 46,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 233
+          }
+        },
+        {
+          "id": "outline-0-3-3-0",
+          "title": "　　　5.1. Simple Statements",
+          "href": "",
+          "index": 47,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 233
+          }
+        },
+        {
+          "id": "outline-0-3-3-1",
+          "title": "　　　5.2. Statement Scope",
+          "href": "",
+          "index": 48,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 236
+          }
+        },
+        {
+          "id": "outline-0-3-3-2",
+          "title": "　　　5.3. Conditional Statements",
+          "href": "",
+          "index": 49,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 237
+          }
+        },
+        {
+          "id": "outline-0-3-3-3",
+          "title": "　　　5.4. Iterative Statements",
+          "href": "",
+          "index": 50,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 247
+          }
+        },
+        {
+          "id": "outline-0-3-3-4",
+          "title": "　　　5.5. Jump Statements",
+          "href": "",
+          "index": 51,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 256
+          }
+        },
+        {
+          "id": "outline-0-3-3-5",
+          "title": "　　　5.6. try Blocks and Exception Handling",
+          "href": "",
+          "index": 52,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 259
+          }
+        },
+        {
+          "id": "outline-0-3-3-6",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 53,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 265
+          }
+        },
+        {
+          "id": "outline-0-3-3-7",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 54,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 265
+          }
+        },
+        {
+          "id": "outline-0-3-4",
+          "title": "　　Chapter 6. Functions",
+          "href": "",
+          "index": 55,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 267
+          }
+        },
+        {
+          "id": "outline-0-3-4-0",
+          "title": "　　　6.1. Function Basics",
+          "href": "",
+          "index": 56,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 268
+          }
+        },
+        {
+          "id": "outline-0-3-4-1",
+          "title": "　　　6.2. Argument Passing",
+          "href": "",
+          "index": 57,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 276
+          }
+        },
+        {
+          "id": "outline-0-3-4-2",
+          "title": "　　　6.3. Return Types and the return Statement",
+          "href": "",
+          "index": 58,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 294
+          }
+        },
+        {
+          "id": "outline-0-3-4-3",
+          "title": "　　　6.4. Overloaded Functions",
+          "href": "",
+          "index": 59,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 303
+          }
+        },
+        {
+          "id": "outline-0-3-4-4",
+          "title": "　　　6.5. Features for Specialized Uses",
+          "href": "",
+          "index": 60,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 310
+          }
+        },
+        {
+          "id": "outline-0-3-4-5",
+          "title": "　　　6.6. Function Matching",
+          "href": "",
+          "index": 61,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 318
+          }
+        },
+        {
+          "id": "outline-0-3-4-6",
+          "title": "　　　6.7. Pointers to Functions",
+          "href": "",
+          "index": 62,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 324
+          }
+        },
+        {
+          "id": "outline-0-3-4-7",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 63,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 328
+          }
+        },
+        {
+          "id": "outline-0-3-4-8",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 64,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 329
+          }
+        },
+        {
+          "id": "outline-0-3-5",
+          "title": "　　Chapter 7. Classes",
+          "href": "",
+          "index": 65,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 331
+          }
+        },
+        {
+          "id": "outline-0-3-5-0",
+          "title": "　　　7.1. Defining Abstract Data Types",
+          "href": "",
+          "index": 66,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 332
+          }
+        },
+        {
+          "id": "outline-0-3-5-1",
+          "title": "　　　7.2. Access Control and Encapsulation",
+          "href": "",
+          "index": 67,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 349
+          }
+        },
+        {
+          "id": "outline-0-3-5-2",
+          "title": "　　　7.3. Additional Class Features",
+          "href": "",
+          "index": 68,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 353
+          }
+        },
+        {
+          "id": "outline-0-3-5-3",
+          "title": "　　　7.4. Class Scope",
+          "href": "",
+          "index": 69,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 366
+          }
+        },
+        {
+          "id": "outline-0-3-5-4",
+          "title": "　　　7.5. Constructors Revisited",
+          "href": "",
+          "index": 70,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 373
+          }
+        },
+        {
+          "id": "outline-0-3-5-5",
+          "title": "　　　7.6. static Class Members",
+          "href": "",
+          "index": 71,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 388
+          }
+        },
+        {
+          "id": "outline-0-3-5-6",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 72,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 393
+          }
+        },
+        {
+          "id": "outline-0-3-5-7",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 73,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 394
+          }
+        },
+        {
+          "id": "outline-0-3-6",
+          "title": "　　Chapter 8. The IO Library",
+          "href": "",
+          "index": 74,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 397
+          }
+        },
+        {
+          "id": "outline-0-3-6-0",
+          "title": "　　　8.1. The IO Classes",
+          "href": "",
+          "index": 75,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 398
+          }
+        },
+        {
+          "id": "outline-0-3-6-1",
+          "title": "　　　8.2. File Input and Output",
+          "href": "",
+          "index": 76,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 405
+          }
+        },
+        {
+          "id": "outline-0-3-6-2",
+          "title": "　　　8.3. string Streams",
+          "href": "",
+          "index": 77,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 411
+          }
+        },
+        {
+          "id": "outline-0-3-6-3",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 78,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 414
+          }
+        },
+        {
+          "id": "outline-0-3-6-4",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 79,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 415
+          }
+        },
+        {
+          "id": "outline-0-4",
+          "title": "　Part II:The C++ Library",
+          "href": "",
+          "index": 80,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 396
+          }
+        },
+        {
+          "id": "outline-0-4-0",
+          "title": "　　Chapter 9. Sequential Containers",
+          "href": "",
+          "index": 81,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 416
+          }
+        },
+        {
+          "id": "outline-0-4-0-0",
+          "title": "　　　9.1. Overview of the Sequential Containers",
+          "href": "",
+          "index": 82,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 417
+          }
+        },
+        {
+          "id": "outline-0-4-0-1",
+          "title": "　　　9.2. Container Library Overview",
+          "href": "",
+          "index": 83,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 420
+          }
+        },
+        {
+          "id": "outline-0-4-0-2",
+          "title": "　　　9.3. Sequential Container Operations",
+          "href": "",
+          "index": 84,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 435
+          }
+        },
+        {
+          "id": "outline-0-4-0-3",
+          "title": "　　　9.4. How a vector Grows",
+          "href": "",
+          "index": 85,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 452
+          }
+        },
+        {
+          "id": "outline-0-4-0-4",
+          "title": "　　　9.5. Additional string Operations",
+          "href": "",
+          "index": 86,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 457
+          }
+        },
+        {
+          "id": "outline-0-4-0-5",
+          "title": "　　　9.6. Container Adaptors",
+          "href": "",
+          "index": 87,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 468
+          }
+        },
+        {
+          "id": "outline-0-4-0-6",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 88,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 471
+          }
+        },
+        {
+          "id": "outline-0-4-0-7",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 89,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 472
+          }
+        },
+        {
+          "id": "outline-0-4-1",
+          "title": "　　Chapter 10. Generic Algorithms",
+          "href": "",
+          "index": 90,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 474
+          }
+        },
+        {
+          "id": "outline-0-4-1-0",
+          "title": "　　　10.1. Overview",
+          "href": "",
+          "index": 91,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 475
+          }
+        },
+        {
+          "id": "outline-0-4-1-1",
+          "title": "　　　10.2. A First Look at the Algorithms",
+          "href": "",
+          "index": 92,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 477
+          }
+        },
+        {
+          "id": "outline-0-4-1-2",
+          "title": "　　　10.3. Customizing Operations",
+          "href": "",
+          "index": 93,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 487
+          }
+        },
+        {
+          "id": "outline-0-4-1-3",
+          "title": "　　　10.4. Revisiting Iterators",
+          "href": "",
+          "index": 94,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 506
+          }
+        },
+        {
+          "id": "outline-0-4-1-4",
+          "title": "　　　10.5. Structure of Generic Algorithms",
+          "href": "",
+          "index": 95,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 517
+          }
+        },
+        {
+          "id": "outline-0-4-1-5",
+          "title": "　　　10.6. Container-Specific Algorithms",
+          "href": "",
+          "index": 96,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 522
+          }
+        },
+        {
+          "id": "outline-0-4-1-6",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 97,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 524
+          }
+        },
+        {
+          "id": "outline-0-4-1-7",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 98,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 525
+          }
+        },
+        {
+          "id": "outline-0-4-2",
+          "title": "　　Chapter 11. Associative Containers",
+          "href": "",
+          "index": 99,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 527
+          }
+        },
+        {
+          "id": "outline-0-4-2-0",
+          "title": "　　　11.1. Using an Associative Container",
+          "href": "",
+          "index": 100,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 528
+          }
+        },
+        {
+          "id": "outline-0-4-2-1",
+          "title": "　　　11.2. Overview of the Associative Containers",
+          "href": "",
+          "index": 101,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 531
+          }
+        },
+        {
+          "id": "outline-0-4-2-2",
+          "title": "　　　11.3. Operations on Associative Containers",
+          "href": "",
+          "index": 102,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 537
+          }
+        },
+        {
+          "id": "outline-0-4-2-3",
+          "title": "　　　11.4. The Unordered Containers",
+          "href": "",
+          "index": 103,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 555
+          }
+        },
+        {
+          "id": "outline-0-4-2-4",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 104,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 559
+          }
+        },
+        {
+          "id": "outline-0-4-2-5",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 105,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 560
+          }
+        },
+        {
+          "id": "outline-0-4-3",
+          "title": "　　Chapter 12. Dynamic Memory",
+          "href": "",
+          "index": 106,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 561
+          }
+        },
+        {
+          "id": "outline-0-4-3-0",
+          "title": "　　　12.1. Dynamic Memory and Smart Pointers",
+          "href": "",
+          "index": 107,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 562
+          }
+        },
+        {
+          "id": "outline-0-4-3-1",
+          "title": "　　　12.2. Dynamic Arrays",
+          "href": "",
+          "index": 108,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 595
+          }
+        },
+        {
+          "id": "outline-0-4-3-2",
+          "title": "　　　12.3. Using the Library:A Text-Query Program",
+          "href": "",
+          "index": 109,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 605
+          }
+        },
+        {
+          "id": "outline-0-4-3-3",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 110,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 612
+          }
+        },
+        {
+          "id": "outline-0-4-3-4",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 111,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 613
+          }
+        },
+        {
+          "id": "outline-0-5",
+          "title": "　Part III:Tools for Class Authors",
+          "href": "",
+          "index": 112,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 614
+          }
+        },
+        {
+          "id": "outline-0-5-0",
+          "title": "　　Chapter 13. Copy Control",
+          "href": "",
+          "index": 113,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 615
+          }
+        },
+        {
+          "id": "outline-0-5-0-0",
+          "title": "　　　13.1. Copy, Assign, and Destroy",
+          "href": "",
+          "index": 114,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 616
+          }
+        },
+        {
+          "id": "outline-0-5-0-1",
+          "title": "　　　13.2. Copy Control and Resource Management",
+          "href": "",
+          "index": 115,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 634
+          }
+        },
+        {
+          "id": "outline-0-5-0-2",
+          "title": "　　　13.3. Swap",
+          "href": "",
+          "index": 116,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 641
+          }
+        },
+        {
+          "id": "outline-0-5-0-3",
+          "title": "　　　13.4. A Copy-Control Example",
+          "href": "",
+          "index": 117,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 645
+          }
+        },
+        {
+          "id": "outline-0-5-0-4",
+          "title": "　　　13.5. Classes That Manage Dynamic Memory",
+          "href": "",
+          "index": 118,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 650
+          }
+        },
+        {
+          "id": "outline-0-5-0-5",
+          "title": "　　　13.6. Moving Objects",
+          "href": "",
+          "index": 119,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 658
+          }
+        },
+        {
+          "id": "outline-0-5-0-6",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 120,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 680
+          }
+        },
+        {
+          "id": "outline-0-5-0-7",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 121,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 680
+          }
+        },
+        {
+          "id": "outline-0-5-1",
+          "title": "　　Chapter 14. Overloaded Operations andConversions",
+          "href": "",
+          "index": 122,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 682
+          }
+        },
+        {
+          "id": "outline-0-5-1-0",
+          "title": "　　　14.1. Basic Concepts",
+          "href": "",
+          "index": 123,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 683
+          }
+        },
+        {
+          "id": "outline-0-5-1-1",
+          "title": "　　　14.2. Input and Output Operators",
+          "href": "",
+          "index": 124,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 689
+          }
+        },
+        {
+          "id": "outline-0-5-1-2",
+          "title": "　　　14.3. Arithmetic and Relational Operators",
+          "href": "",
+          "index": 125,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 694
+          }
+        },
+        {
+          "id": "outline-0-5-1-3",
+          "title": "　　　14.4. Assignment Operators",
+          "href": "",
+          "index": 126,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 697
+          }
+        },
+        {
+          "id": "outline-0-5-1-4",
+          "title": "　　　14.5. Subscript Operator",
+          "href": "",
+          "index": 127,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 699
+          }
+        },
+        {
+          "id": "outline-0-5-1-5",
+          "title": "　　　14.6. Increment and Decrement Operators",
+          "href": "",
+          "index": 128,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 701
+          }
+        },
+        {
+          "id": "outline-0-5-1-6",
+          "title": "　　　14.7. Member Access Operators",
+          "href": "",
+          "index": 129,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 704
+          }
+        },
+        {
+          "id": "outline-0-5-1-7",
+          "title": "　　　14.8. Function-Call Operator",
+          "href": "",
+          "index": 130,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 707
+          }
+        },
+        {
+          "id": "outline-0-5-1-8",
+          "title": "　　　14.9. Overloading, Conversions, and Operators",
+          "href": "",
+          "index": 131,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 717
+          }
+        },
+        {
+          "id": "outline-0-5-1-9",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 132,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 729
+          }
+        },
+        {
+          "id": "outline-0-5-1-10",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 133,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 730
+          }
+        },
+        {
+          "id": "outline-0-5-2",
+          "title": "　　Chapter 15. Object-Oriented Programming",
+          "href": "",
+          "index": 134,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 731
+          }
+        },
+        {
+          "id": "outline-0-5-2-0",
+          "title": "　　　15.1. OOP:An Overview",
+          "href": "",
+          "index": 135,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 731
+          }
+        },
+        {
+          "id": "outline-0-5-2-1",
+          "title": "　　　15.2. Defining Base and Derived Classes",
+          "href": "",
+          "index": 136,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 734
+          }
+        },
+        {
+          "id": "outline-0-5-2-2",
+          "title": "　　　15.3. Virtual Functions",
+          "href": "",
+          "index": 137,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 746
+          }
+        },
+        {
+          "id": "outline-0-5-2-3",
+          "title": "　　　15.4. Abstract Base Classes",
+          "href": "",
+          "index": 138,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 752
+          }
+        },
+        {
+          "id": "outline-0-5-2-4",
+          "title": "　　　15.5. Access Control and Inheritance",
+          "href": "",
+          "index": 139,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 755
+          }
+        },
+        {
+          "id": "outline-0-5-2-5",
+          "title": "　　　15.6. Class Scope under Inheritance",
+          "href": "",
+          "index": 140,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 762
+          }
+        },
+        {
+          "id": "outline-0-5-2-6",
+          "title": "　　　15.7. Constructors and Copy Control",
+          "href": "",
+          "index": 141,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 768
+          }
+        },
+        {
+          "id": "outline-0-5-2-7",
+          "title": "　　　15.8. Containers and Inheritance",
+          "href": "",
+          "index": 142,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 778
+          }
+        },
+        {
+          "id": "outline-0-5-2-8",
+          "title": "　　　15.9. Text Queries Revisited",
+          "href": "",
+          "index": 143,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 783
+          }
+        },
+        {
+          "id": "outline-0-5-2-9",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 144,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 799
+          }
+        },
+        {
+          "id": "outline-0-5-2-10",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 145,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 800
+          }
+        },
+        {
+          "id": "outline-0-5-3",
+          "title": "　　Chapter 16. Templates and GenericProgramming",
+          "href": "",
+          "index": 146,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 802
+          }
+        },
+        {
+          "id": "outline-0-5-3-0",
+          "title": "　　　16.1. Defining a Template",
+          "href": "",
+          "index": 147,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 803
+          }
+        },
+        {
+          "id": "outline-0-5-3-1",
+          "title": "　　　16.2. Template Argument Deduction",
+          "href": "",
+          "index": 148,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 836
+          }
+        },
+        {
+          "id": "outline-0-5-3-2",
+          "title": "　　　16.3. Overloading and Templates",
+          "href": "",
+          "index": 149,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 857
+          }
+        },
+        {
+          "id": "outline-0-5-3-3",
+          "title": "　　　16.4. Variadic Templates",
+          "href": "",
+          "index": 150,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 862
+          }
+        },
+        {
+          "id": "outline-0-5-3-4",
+          "title": "　　　16.5. Template Specializations",
+          "href": "",
+          "index": 151,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 871
+          }
+        },
+        {
+          "id": "outline-0-5-3-5",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 152,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 879
+          }
+        },
+        {
+          "id": "outline-0-5-3-6",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 153,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 879
+          }
+        },
+        {
+          "id": "outline-0-6",
+          "title": "　Part IV:Advanced Topics",
+          "href": "",
+          "index": 154,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 881
+          }
+        },
+        {
+          "id": "outline-0-6-0",
+          "title": "　　Chapter 17. Specialized Library Facilities",
+          "href": "",
+          "index": 155,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 882
+          }
+        },
+        {
+          "id": "outline-0-6-0-0",
+          "title": "　　　17.1. The tuple Type",
+          "href": "",
+          "index": 156,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 883
+          }
+        },
+        {
+          "id": "outline-0-6-0-1",
+          "title": "　　　17.2. The bitset Type",
+          "href": "",
+          "index": 157,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 889
+          }
+        },
+        {
+          "id": "outline-0-6-0-2",
+          "title": "　　　17.3. Regular Expressions",
+          "href": "",
+          "index": 158,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 896
+          }
+        },
+        {
+          "id": "outline-0-6-0-3",
+          "title": "　　　17.4. Random Numbers",
+          "href": "",
+          "index": 159,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 915
+          }
+        },
+        {
+          "id": "outline-0-6-0-4",
+          "title": "　　　17.5. The IO Library Revisited",
+          "href": "",
+          "index": 160,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 924
+          }
+        },
+        {
+          "id": "outline-0-6-0-5",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 161,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 943
+          }
+        },
+        {
+          "id": "outline-0-6-0-6",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 162,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 944
+          }
+        },
+        {
+          "id": "outline-0-6-1",
+          "title": "　　Chapter 18. Tools for Large Programs",
+          "href": "",
+          "index": 163,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 946
+          }
+        },
+        {
+          "id": "outline-0-6-1-0",
+          "title": "　　　18.1. Exception Handling",
+          "href": "",
+          "index": 164,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 946
+          }
+        },
+        {
+          "id": "outline-0-6-1-1",
+          "title": "　　　18.2. Namespaces",
+          "href": "",
+          "index": 165,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 962
+          }
+        },
+        {
+          "id": "outline-0-6-1-2",
+          "title": "　　　18.3. Multiple and Virtual Inheritance",
+          "href": "",
+          "index": 166,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 983
+          }
+        },
+        {
+          "id": "outline-0-6-1-3",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 167,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 999
+          }
+        },
+        {
+          "id": "outline-0-6-1-4",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 168,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 999
+          }
+        },
+        {
+          "id": "outline-0-6-2",
+          "title": "　　Chapter 19. Specialized Tools andTechniques",
+          "href": "",
+          "index": 169,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1002
+          }
+        },
+        {
+          "id": "outline-0-6-2-0",
+          "title": "　　　19.1. Controlling Memory Allocation",
+          "href": "",
+          "index": 170,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1003
+          }
+        },
+        {
+          "id": "outline-0-6-2-1",
+          "title": "　　　19.2. Run-Time Type Identification",
+          "href": "",
+          "index": 171,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1009
+          }
+        },
+        {
+          "id": "outline-0-6-2-2",
+          "title": "　　　19.3. Enumerations",
+          "href": "",
+          "index": 172,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1018
+          }
+        },
+        {
+          "id": "outline-0-6-2-3",
+          "title": "　　　19.4. Pointer to Class Member",
+          "href": "",
+          "index": 173,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1022
+          }
+        },
+        {
+          "id": "outline-0-6-2-4",
+          "title": "　　　19.5. Nested Classes",
+          "href": "",
+          "index": 174,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1032
+          }
+        },
+        {
+          "id": "outline-0-6-2-5",
+          "title": "　　　19.6. union:A Space-Saving Class",
+          "href": "",
+          "index": 175,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1036
+          }
+        },
+        {
+          "id": "outline-0-6-2-6",
+          "title": "　　　19.7. Local Classes",
+          "href": "",
+          "index": 176,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1042
+          }
+        },
+        {
+          "id": "outline-0-6-2-7",
+          "title": "　　　19.8. Inherently Nonportable Features",
+          "href": "",
+          "index": 177,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1045
+          }
+        },
+        {
+          "id": "outline-0-6-2-8",
+          "title": "　　　Chapter Summary",
+          "href": "",
+          "index": 178,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1053
+          }
+        },
+        {
+          "id": "outline-0-6-2-9",
+          "title": "　　　Defined Terms",
+          "href": "",
+          "index": 179,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1054
+          }
+        },
+        {
+          "id": "outline-0-7",
+          "title": "　Appendix A. The Library",
+          "href": "",
+          "index": 180,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1056
+          }
+        },
+        {
+          "id": "outline-0-8",
+          "title": "　Index",
+          "href": "",
+          "index": 181,
+          "location": {
+            "type": "pdf",
+            "pageNumber": 1084
+          }
+        }
+      ],
+      "chapterCount": 182,
+      "pageCount": 1399
+    },
     {
       "id": "47c006edc67cf5abdbab",
       "title": "遮天",
